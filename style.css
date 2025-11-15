@@ -6,7 +6,7 @@
 .smile{
     width: 200px;
     height: 200px;
-    background-color: navy;
+    background-color: rgb(197, 79, 118);
     border-radius: 50%;
     border: 2px solid black;
     position: relative;
@@ -60,7 +60,7 @@
     }
 }
 .eyebrow1{
-    width: 40px ;
+    width: 50px ;
     height: 10px ;
     position: absolute;
     top: 32px;
@@ -102,7 +102,7 @@
     position: absolute;
     top: 45px;
     right: 32px;
-    animation: jatin 3s linear infinite;
+    animation: pareek 3s linear infinite;
 }
 
 .nose{
