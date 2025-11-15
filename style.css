@@ -1,0 +1,144 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.smile{
+    width: 200px;
+    height: 200px;
+    background-color: navy;
+    border-radius: 50%;
+    border: 2px solid black;
+    position: relative;
+    margin: 50px;
+    animation: dron 7s linear infinite;
+}
+@keyframes dron{
+    0%{
+        position: absolute;
+        left: 0;
+        top: 0;
+        transform: rotate(0deg);
+    }
+    25%{
+        position: absolute;
+        left: 1000px;
+        top: 0;
+        transform: rotate(180deg);
+    }
+    50%{
+        position: absolute;
+        left: 0px;
+        top: 0;
+        transform: rotate(0deg);
+    }
+    
+}
+.eye{
+    width: 30px ;
+    height: 40px ;
+    border-radius: 50%;
+    background-color: wheat;
+    position: absolute;
+    top: 45px;
+    left: 32px;
+    animation: Two 1s 4s linear ;
+  
+}
+@keyframes Two{
+    0%{
+        top: 45px;
+        height: 40px;
+    }
+    50%{
+        top: 60px;
+        height: 0;
+    }
+    100%{
+        top:45px;
+        height: 40px;
+    }
+}
+.eyebrow1{
+    width: 40px ;
+    height: 10px ;
+    position: absolute;
+    top: 32px;
+    left: 28px;
+    border-radius: 50%;
+    border-top: 2px solid ;
+    animation: one 1s 4s linear ;
+}
+@keyframes one{
+    0%{
+        top: 32px;
+        border-radius: 50%;
+    }
+    50%{
+        top: 50px;
+        border-radius: 10%;
+    }
+    100%{
+        top: 32px;
+        border-radius: 50%;
+    }
+}
+.eyebrow2{
+    width: 40px ;
+    height: 10px ;
+    position: absolute;
+    top: 32px;
+    right: 28px;
+    border-radius: 50%;
+    border-top: 2px solid ;
+  
+}
+
+.eye1{
+    width: 30px ;
+    height: 40px ;
+    border-radius: 50%;
+    background-color: wheat;
+    position: absolute;
+    top: 45px;
+    right: 32px;
+    animation: jatin 3s linear infinite;
+}
+
+.nose{
+    width: 7px ;
+    height: 50px;
+    position: absolute;
+    top: 80px;
+    left: 92px;
+    border:1px solid;
+    border-radius: 50%;
+}
+
+.smilebox{
+    width: 70px ;
+    height: 80px ;
+    position: absolute;
+    bottom: 22px;
+    left: 62px;
+    border-radius: 50%;
+    border-bottom: 3px solid ;
+    animation: four 1s 4s linear;
+    transition:  2s linear;
+}
+@keyframes four{
+    0%{
+        left: 76px;
+        width: 35px;
+      
+    }
+    50%{
+        width: 35px;
+    }
+    100%{
+        width:35px ;
+        left: 76px;
+        
+    }
+   
+}
